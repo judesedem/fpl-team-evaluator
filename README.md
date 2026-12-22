@@ -2,6 +2,9 @@
 
 Predicts points for your own team and compares them with actual points once the gameweek is over. List your players in team.txt.
 
+This tool is meant to aid your decisions, not replace human intuition, which isn't easily
+replaceable. Use its numbers as one input and make the final call yourself.
+
 ## Setup
 
 ```bash
@@ -17,6 +20,15 @@ python3 evaluate_team.py     # or: python3 evaluate_team.py 16 team.txt
 ```
 
 With no gameweek given, the next one is used.
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+python3 -m pytest
+```
+
+The tests use synthetic data and need no network access.
 
 ## Model
 
