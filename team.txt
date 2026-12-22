@@ -1,0 +1,16 @@
+# captain can be changed by moving the 'captain:' label
+start: Verbruggen
+start: Hill
+start: Hall
+captain: De Cuyper
+start: Wirtz
+start: Tavernier
+start: Barnes
+start: Gross
+start: Odegaard
+start: Calvert-Lewin
+vice: Haaland
+bench: Raya
+bench: Gvardiol
+bench: Evanilson
+bench: Calafiori
